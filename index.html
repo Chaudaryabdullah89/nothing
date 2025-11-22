@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NAV BAR PRACTICE</title>
+</head>
+
+<body>
+    <style>
+        * {
+            background-color: rgb(255, 255, 255);
+            /* margin or padding ko zero kia ha  */
+            margin: 0;  
+            padding: 0;
+            box-sizing: border-box;
+
+
+        }
+
+        .navbar{
+         display: flex;
+         justify-content: space-between;
+         background-color: rgb(103, 103, 103);
+
+        }
+
+
+        ul {
+            display: flex;
+         background-color: rgb(103, 103, 103);
+
+            /* new things ya apply ki  */
+            padding: 25px;
+            gap: 45px ;;
+            
+            
+            /* is sab ko remove kia ha  q kaaa ya kam padding sa joo ga   */
+            /* position: relative;
+            border: 2px solid rgba(0, 0, 0, 0.744);
+            margin-top: 47px;
+            margin-left: -14px;
+            width: 96vw;
+            height: 24px; */
+
+        }
+
+
+
+        ul li {
+
+            list-style: none;
+            font-size: 21px;
+            color: rgb(194, 14, 14);
+            /* ider same bg dana ki zarooort ni ha */
+            /* background-color: rgb(0, 0, 0); */
+
+        }
+
+        .a {
+
+            text-decoration: none;
+            background-color: rgb(103, 103, 103);
+        }
+       
+
+        /* .b {
+            text-decoration: none;
+            background-color: rgb(97, 97, 97);
+        }
+
+        .c {
+
+            text-decoration: none;
+            background-color: rgb(103, 103, 103);
+        }
+
+        .d {
+            text-decoration: none;
+            background-color: rgb(103, 103, 103);
+        }
+
+        .e {
+            text-decoration: none;
+            background-color: rgb(103, 103, 103);
+        } */
+
+ .image{
+    /* just margin ka use kr ka adjust kia ha browser console opne kr ka element ko inspect kr ka smj  */
+    margin: 22px 50px 0 10px;
+      background-color: rgb(103, 103, 103);
+   
+    /* display: flex; */
+    /* justify-content: center; */
+    /* align-items: center; */
+    /* max-width: 300px; */
+ }
+        .image img {
+              background-color: rgb(103, 103, 103);
+            /* this is most bad approach to use relative  */
+            /* position: relative;
+            margin-top: -400px;
+            margin-left: 940px;
+            margin-bottom: 23px;
+            box-sizing: border-box;
+            background-color: rgb(0, 0, 0); */
+         /* background-color: rgb(103, 103, 103);
+         margin: 0px 50px 0px 10px;
+         margin-top: 22px; */
+          
+
+ 
+
+
+        }
+
+
+        .abc {
+
+/*           
+            margin: 0px;
+            height: 200px;
+            width: 98.5vw;
+            border: 2px solid black;
+            position: relative; */
+        
+
+        }
+    </style>
+ <!--  jab bi koi section banooo mtlb website ik particular part too us ko group krna ka lia div use krooo or wo div fir ap ki parent div ho gi ya better approch ha -->
+    <div class="navbar" >
+
+        <!-- ab dahan kroo ka is div jis ko ham na navabr class di ha is ka andar ab 2 elements ul or img is ka mtlb ab ham in dono ko flex kr skta amna smna karna ka lia -->
+
+    <ul>
+
+           <!-- har ak ancher tag koo alg class dena ki zarrot ni hoti q ka most of cases me ancher ka css same hoti too same class da dety   -->
+    <!-- gap dena ka lia &nbsp  ya use ni krni chya jab ul too flex kkia hua too us main ham har element main gap da dena skta check css -->
+        <li><a href="https://www.google.com" target="_blank" class="a" style="color: black;">Home</a></li>
+        <li><a href="https://www.youtube.com" target="_blank" class="a" style="color: black;">About</a></li>
+        <li><a href="https://www.snapchat.com" target="_blank" class="a" style="color: black;">Contact</a></li>
+        <li><a href="https://www.tiktok.com" target="_blank" class="a" style="color: black;">Services</a></li>
+        <li><a href="https://www.yahoo.com" target="_blank" class="a" style="color: black;">Terms</a></li>
+    </ul>
+
+
+    
+    <div class="image" >
+
+        <img class="img" src="https://cdn3.iconfinder.com/data/icons/essential-rounded/64/Rounded-31-512.png"
+            height="28px" width="28px">
+    </div>
+    
+
+ 
+
+</div>
+
+
+
+</body>
+
+</html>
